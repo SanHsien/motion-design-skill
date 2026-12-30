@@ -1,0 +1,9 @@
+{
+  "repo": "https://github.com/LottieFiles/motion-design-skill.git",
+  "branch": "main",
+  "reviewed_through": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+  "reviewed_date": "2026-12-30",
+  "reviewed_pr_through": 17,
+  "reviewed_issue_through": 17,
+  "decision_log": "docs/DECISIONS.md"
+}

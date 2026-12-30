@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # fleet-waiver: freshness -- 純 Markdown 動態設計原則技能包，無套件依賴或執行期腳本
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Asia/Taipei"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "github-actions"]
+    groups:
+      github-actions:
+        patterns: ["*"]

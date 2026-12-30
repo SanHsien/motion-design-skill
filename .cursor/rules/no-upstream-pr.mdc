@@ -1,0 +1,6 @@
+---
+description: PR and push strictly target SanHsien/motion-design-skill
+alwaysApply: true
+---
+
+本倉庫為 fork `SanHsien/motion-design-skill`（上游 `LottieFiles/motion-design-skill`）。所有 commit、push 與 PR 一律僅指向 `SanHsien/motion-design-skill`，禁止對上游開 PR 或推送。

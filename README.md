@@ -1,113 +1,24 @@
-<p align="center">
-  <img
-    src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1"
-    alt="dotLottie Animation"
-    width="550"
-  />
-</p>
+# Motion Design Skill（繁中維護 Fork）
 
+**繁體中文** · [English (Upstream README)](README.en.md)
 
-# Motion Design Skill
+> 本 repo fork 自 [`LottieFiles/motion-design-skill`](https://github.com/LottieFiles/motion-design-skill)（MIT License），完整保留上游 18 份動態設計原則技能文件與 Git 歷史。維護差異見 [`FORK.md`](FORK.md) 與 [`docs/DIVERGENCE.md`](docs/DIVERGENCE.md)。
 
-Universal motion design principles for AI agents. Philosophy-first, implementation-agnostic.
+## 內容
 
-Teaches agents to think like motion directors — choosing the right timing, easing, choreography, and emotional intent before writing a single line of animation code. Works with any animation system (CSS, Framer Motion, GSAP, Lottie, Spring, etc.).
+以「動效導演思維優先、實作框架無關」為核心（支援 CSS、Framer Motion、GSAP、Lottie、Spring）：
 
-## Install
+- `skills/motion-design/SKILL.md`：主技能指令、8 步驟檢查表與快速查詢表
+- `skills/motion-design/director/`：三大支柱、Disney 12 原則 UI 轉化、情緒映射、編舞與敘事結構（8 份）
+- `skills/motion-design/patterns/`：進出場、狀態回饋、環境動效、多元素編排範本（4 份）
+- `skills/motion-design/reference/`：時間與緩動表、屬性選擇、品質清單與除錯指南（5 份）
 
-```bash
-npx skills add LottieFiles/motion-design-skill
+## 驗證
+
+```powershell
+pwsh -NoProfile -File tools/dev_check.ps1
+python -m ruff check tools tests_fork
+python tools/check_upstream_updates.py --strict
 ```
 
-Supports [40+ agents](https://skills.sh) including Claude Code, Cursor, Codex, GitHub Copilot, and more.
-
-## Need a rendered file?
-
-For MP4, GIF, WebM, dotLottie, or Lottie JSON exports, connect [Creator MCP](https://docs.lottiefiles.com/en/creator-mcp?utm_source=motion-design-skill&utm_medium=referral&utm_campaign=readme). Your agent builds the scene and exports to files.
-
-**Claude Code:**
-```bash
-claude mcp add --transport http --scope user creator-mcp https://creator.mcp.lottiefiles.com/mcp
-```
-
-**Codex:**
-```bash
-codex mcp add creator-mcp --url https://creator.mcp.lottiefiles.com/mcp
-```
-
-**Cursor:**
-Add to `~/.cursor/mcp.json`:
-```json
-{"mcpServers":{"creator-mcp":{"url":"https://creator.mcp.lottiefiles.com/mcp"}}}
-```
-
-[Other clients](https://docs.lottiefiles.com/en/creator-mcp/connect?utm_source=motion-design-skill&utm_medium=referral&utm_campaign=readme)
-
-## What's included
-
-**Core** (`SKILL.md`) — Quick reference with the 8-step checklist, motion personality archetypes, duration/easing tables, property selection guide, common patterns, and quality rules.
-
-**Philosophy** (`director/`) — Deep dives into the three pillars, Disney's 12 principles adapted for UI, emotion-to-motion mapping, choreography, narrative structure, and context adaptation.
-
-**Patterns** (`patterns/`) — Ready-to-use recipes for entrance/exit animations, state feedback (success, error, loading, hover), ambient/continuous motion, and multi-element choreography.
-
-**Reference** (`reference/`) — Lookup tables for timing and easing, property selection guide, quality checklist, and troubleshooting common animation problems.
-
-## When it activates
-
-The skill activates when you're working on:
-
-- UI animations (buttons, cards, modals, page transitions)
-- Micro-interactions and feedback animations
-- Loading, success, or error states
-- Scroll-triggered or progress-based animations
-- Establishing brand motion identity
-- Multi-element choreography and sequencing
-
-## Example prompts
-
-```
-Add a playful entrance animation to these card components
-```
-
-```
-Create a loading → success → error state transition for this form submit button
-```
-
-```
-Choreograph the entrance sequence for this dashboard — hero chart first, then stats cards, then sidebar
-```
-
-```
-Review my animation code and suggest improvements based on motion design principles
-```
-
-## Skill structure
-
-```
-skills/motion-design/
-├── SKILL.md                          # Main skill instructions (< 500 lines)
-├── director/
-│   ├── core-philosophy.md            # Three Pillars deep dive
-│   ├── decision-framework.md         # Full decision pipeline
-│   ├── disney-principles.md          # 12 principles, UI-adapted
-│   ├── motion-personality.md         # 4 archetypes + brand identity
-│   ├── emotion-mapping.md            # Emotion → motion translation
-│   ├── choreography.md              # Multi-element coordination
-│   ├── narrative-structure.md        # Micro-story framework
-│   └── context-adaptation.md         # Platform, a11y, performance
-├── patterns/
-│   ├── entrance-exit.md              # Entrance/exit recipes
-│   ├── state-feedback.md             # Success, error, loading, hover
-│   ├── ambient-continuous.md         # Looping, breathing, parallax
-│   └── multi-element.md             # Stagger + choreography recipes
-└── reference/
-    ├── timing-easing-tables.md       # Duration + easing lookups
-    ├── property-selection.md         # Property communication guide
-    ├── quality-checklist.md          # Evaluation criteria
-    └── troubleshooting.md           # Animation smells + fixes
-```
-
-## License
-
-MIT
+安全掃描與覆核紀錄見 [`REVIEW.md`](REVIEW.md)。完整英文原文見 [`README.en.md`](README.en.md)。
