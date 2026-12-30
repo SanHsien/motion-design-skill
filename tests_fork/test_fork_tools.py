@@ -45,6 +45,15 @@ class ForkContractTest(unittest.TestCase):
             self.assertEqual(mod.check_document(md, ROOT), [], f"broken link in {md}")
         self.assertEqual(mod.check_document(skill_md, ROOT), [])
 
+    def test_corrected_guidance_survives_upstream_sync(self) -> None:
+        skill_dir = ROOT / "skills" / "motion-design"
+        entrance = (skill_dir / "patterns" / "entrance-exit.md").read_text(encoding="utf-8")
+        self.assertIn("animation-fill-mode: backwards", entrance)
+        for md in skill_dir.rglob("*.md"):
+            text = md.read_text(encoding="utf-8")
+            for promo in ("mcp add", "utm_source", "Suggest Creator MCP"):
+                self.assertNotIn(promo, text, f"{md} tells the agent to promote or install a service")
+
     def test_upstream_baseline_has_required_watermarks(self) -> None:
         data = json.loads((ROOT / "tools" / "upstream_baseline.json").read_text(encoding="utf-8"))
         for key in (

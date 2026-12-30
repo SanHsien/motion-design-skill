@@ -42,6 +42,7 @@ Expand: arrow rotates (150ms) + height expands (250ms) + content fades at 50ms (
 
 ### Page Transition
 Current slides left+fades (300ms, ease-in) → new from right (400ms, ease-out, 100ms delay) → hero scales in → content staggers (50ms). Optional shared element morph (400ms).
+Fixed-position UI inside the page: see the fill-mode note in [entrance-exit.md](entrance-exit.md).
 
 ### Drag and Drop
 Drag: lift (scale 1.03, 150ms); others shift (200ms). Drop: settle (scale 1.0, 200ms); gaps close.

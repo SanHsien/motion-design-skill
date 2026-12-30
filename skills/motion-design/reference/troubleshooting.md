@@ -53,6 +53,10 @@
 - No GPU acceleration → transform + opacity
 - All simultaneous → stagger to spread load
 
+## Fixed Elements Scroll Away After a Transition
+- `forwards`/`both` holds a transform on the wrapper → use `backwards` or none
+- Wrapper has filter/backdrop-filter/will-change/contain → move the fixed UI outside it
+
 ## Quick Diagnostic
 
 1. No linear on spatial movement

@@ -19,7 +19,7 @@
 ### 上游保留邊界
 
 - 上游 `README.en.md` 內提及之 `Creator MCP` 與 `npx skills add` 屬上游官方說明文字；本 fork 不自動安裝或連接外部遠端 MCP。
-- 全部 18 份 `skills/motion-design/**/*.md` 保持上游原貌，零分岔。
+- `skills/motion-design/` 原本零分岔；2026-12-30 複查後修改 5 份，理由見 `docs/DECISIONS.md` 與 `docs/DIVERGENCE.md`。
 
 ### 驗證紀錄（`2026-12-30`）
 

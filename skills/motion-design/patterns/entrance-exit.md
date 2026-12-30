@@ -80,3 +80,5 @@ Best for: modals, dialogs, notifications, popovers, tooltips.
 1. Current page slides left + fades (300ms, ease-in)
 2. New page from right + fades in (400ms, ease-out, 100ms delay)
 3. Shared elements morph (400ms, ease-in-out)
+
+**Fixed-position UI**: when the end state is the element's default, use `animation-fill-mode: backwards` (or none), never `forwards`/`both`. A held `transform: none` end keyframe still makes the page wrapper the containing block for `position: fixed` children, so floating buttons, composers and toasts scroll away with the content. Keep that UI outside any wrapper with `transform`, `filter`, `backdrop-filter`, `will-change: transform` or `contain: paint`, and check that it stays put while scrolling after the transition.
